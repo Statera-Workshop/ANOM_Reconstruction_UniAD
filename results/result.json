@@ -1,0 +1,17 @@
+{
+ "name": "ua_uniad",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9415,
+ "chance": 0.5,
+ "first10_loss": 0.0716,
+ "last10_loss": 0.01532,
+ "gpu_h": 0.02,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 08:15",
+ "notes": "UniAD (You et al. 2022) reduced: 8x8 tokens (layer3 + pooled layer2 -> 256), feature jitter, 2 encoder + 2 query-decoder transformer layers with neighbour-masked attention (3x3), reconstruct the tokens; score = max token reconstruction error; normal train 7433, test 6699 (4848 anomalies); steps 3000; seed 777"
+}
